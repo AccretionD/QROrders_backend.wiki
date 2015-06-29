@@ -5,10 +5,10 @@ Welcome to the QROrders_backend wiki!
 We followed this tutorial to setting up the raspberry Pi as access point and dhcp server
   https://learn.adafruit.com/setting-up-a-raspberry-pi-as-a-wifi-access-point/install-software
 
-Then we configure the dhcp server and hostapd (access-point), we reboot the raspberry and we got this issue:
+Then we configure the dhcp server and hostapd (access-point), we reboot the raspberry and we got this problem:
 http://raspberrypi.stackexchange.com/questions/8614/isc-dhcp-server-install-and-run-problem
 
-We've tried some configurations but we always got that issue.
+We've tried some configurations but we always got that problem.
 
 To set up the wlan0 interface when Pi boots, in the `/etc/network/interfaces` file, we add the following line:
 > gateway 192.168.1.1
